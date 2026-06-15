@@ -4,12 +4,14 @@ Learning materials for Git and version control.
 
 ## What This Repository Is For
 
-This repository stores study assets such as slides, images, and notes for Git topics.
+This repository stores study assets such as slides, preview images, and notes for Git topics.
 
 ## Current Material
 
 - Module 1 slide (PDF): [The Repository Slide](module-1/the-repo/The_Repository_Slide.pdf)
 - Module 1 preview image: [The Repository Preview](module-1/the-repo/The_Repository.png)
+- Module 1 slide (PDF): [The Forge Slide](module-1/the-forge/The_Forge.pdf)
+- Module 1 preview image: [The Forge Preview](module-1/the-forge/The_Forge.png)
 
 ## How To View PDF Slides On GitHub
 
