@@ -33,3 +33,7 @@ To avoid updating this README often:
 1. git add .
 2. git commit -m "docs: update learning materials"
 3. git push
+
+## License
+
+This repository is licensed under the Apache License 2.0. See [LICENSE](LICENSE).
